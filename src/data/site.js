@@ -11,7 +11,7 @@ export const site = {
         leetcode: 'https://leetcode.com/u/Naman_Naman_Naman/',
         instagram: 'https://instagram.com/nnammaan',
         x: 'https://x.com/',
-        gmail: 'https://mail.google.com/mail/?view=cm&fs=1&to=namanshrivastava.connect@email.com&su=Let’s+Work+Together&body=Hi+Naman,',
-        emailPure: "namanshrivastava.connect@email.com",
+        gmail: 'https://mail.google.com/mail/?view=cm&fs=1&to=namanshrivastava.connect@gmail.com&su=Let’s+Work+Together&body=Hi+Naman,',
+        emailPure: "namanshrivastava.connect@gmail.com",
     },
 };
